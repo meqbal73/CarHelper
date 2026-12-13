@@ -22,7 +22,6 @@ CarHelper is a web app we are building to help car owners easily figure out what
 ## Live Demo
 
 - **Website:** https://carhelper.onrender.com (free plan: the first visit after a quiet period can take about a minute to wake up)
-- **Video demo:** _add your video link here_
 - **Report, presentation and proposal:** see the [`docs`](docs) folder
 
 ## Team
