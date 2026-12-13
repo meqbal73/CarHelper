@@ -1,0 +1,15 @@
+/CarHelper/src/main/resources/application.properties
+
+# build output and IDE files
+/CarHelper/target/
+/frontend/build/
+node_modules/
+.idea/
+*.iml
+.env
+.env.local
+.DS_Store
+
+# logs and Office temp files
+*.log
+~$*

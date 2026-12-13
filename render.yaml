@@ -1,0 +1,32 @@
+# Render Blueprint: creates the database and the website in one click.
+databases:
+  - name: carhelper-db
+    plan: free
+    databaseName: carhelper
+    user: carhelper
+
+services:
+  - type: web
+    name: carhelper
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    envVars:
+      - key: DB_HOST
+        fromDatabase: { name: carhelper-db, property: host }
+      - key: DB_PORT
+        fromDatabase: { name: carhelper-db, property: port }
+      - key: DB_NAME
+        fromDatabase: { name: carhelper-db, property: database }
+      - key: DB_USER
+        fromDatabase: { name: carhelper-db, property: user }
+      - key: DB_PASSWORD
+        fromDatabase: { name: carhelper-db, property: password }
+      # Render asks you to paste these when you create the Blueprint
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: DEEPSEEK_API_KEY
+        sync: false

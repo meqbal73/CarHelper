@@ -1,0 +1,7 @@
+**/node_modules
+**/target
+**/build
+docs
+.git
+*.log
+CarHelper/src/main/resources/application.properties
